@@ -65,3 +65,7 @@ Si utilizas este software con fines de investigación, cita el repositorio y la 
 ## Comentarios y reporte de errores
 
 Comunica problemas reproducibles, versión del sistema operativo y de Slicer, y mensajes de error sin datos sensibles. Utiliza ejemplos sintéticos cuando sea posible. La validación clínica y la utilización para decisiones asistenciales quedan fuera del alcance de esta versión.
+
+## Cómo citar este software
+
+Barreto Menéndez, J. A. (2026). *Kurimoto Navigator: software de navegación bronquial endoluminal virtual y trazado bronquial tomográfico* (versión 0.9.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25613292
