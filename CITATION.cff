@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Si utiliza este software de investigación, cítelo indicando la versión."
+title: "Kurimoto Navigator"
+type: software
+authors:
+  - family-names: "Barreto Menéndez"
+    given-names: "Jaime Alberto"
+    affiliation: "Hospital Universitario de Santander, Bucaramanga, Colombia"
+version: "0.9.0"
+date-released: "2026-12-21"
+keywords:
+  - broncoscopia virtual
+  - trazado bronquial
+  - tomografía computarizada
+  - 3D Slicer

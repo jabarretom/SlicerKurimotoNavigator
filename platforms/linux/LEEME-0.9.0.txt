@@ -1,0 +1,54 @@
+KURIMOTO NAVIGATOR 0.9.0 — UBUNTU / LINUX x86-64
+3D Slicer 5.12.4, revisión 34645.
+Navegación endoluminal con fines académicos. No validado para uso clínico.
+Desarrollado por Jaime Barreto, neumólogo intervencionista,
+Hospital Universitario de Santander.
+
+INSTALACIÓN
+1. Guarde las escenas abiertas y conserve sus carpetas de casos y modelos.
+2. En Slicer, Extensions Manager > instalar extensión desde archivo.
+   Seleccione este .tar.gz SIN descomprimirlo. Reinicie Slicer.
+   Si no permite la actualización, desinstale solo Kurimoto Navigator
+   anterior desde el gestor, reinicie, instale y reinicie de nuevo.
+   No borre los casos, ni .totalsegmentator, ni el motor privado.
+   Si además había una copia manual, retire solo su ruta antigua de
+   Edit > Application Settings > Modules > Additional module paths;
+   no quite rutas de otras extensiones.
+3. Seleccione Kurimoto Navigator y confirme que dice 0.9.0.
+4. Espere la comprobación automática. Si pide motor, pulse
+   Configurar motor IA (primera instalación) y confirme como usuario
+   habitual (sin sudo). Puede necesitar Internet y varios GB de espacio.
+   Reutiliza dependencias compatibles y el checkpoint oficial local
+   comprobado; instala faltantes de forma privada, sin cambiar Slicer.
+   Conserva una pareja torch/torchvision utilizable; de no existir,
+   instala la pareja CPU oficial. CUDA automático si torch lo admite.
+5. Espere “Motor IA comprobado: listo para análisis local”.
+   En caso de error, pulse Ver registro del motor IA.
+   Registros y motor: ~/.local/share/KurimotoNavigator (o XDG_DATA_HOME
+   absoluto, conservando el motor previamente instalado).
+6. Cargue TC, marque la diana, prepare revisión local, analice.
+   Puede elegir su carpeta de casos anterior desde el módulo. El valor
+   predeterminado es ~/KurimotoNavigator/casos_locales.
+   Si falla la semilla automática, marque inicio traqueal opcional y
+   repita el paso 3 del módulo (Analizar con IA local).
+7. Abra navegación y atlas. Se usa xdg-open con el entorno original
+   del sistema; la ruta también se copia. Si el navegador no aparece,
+   abra navegacion.html en la carpeta virtual desde el navegador habitual.
+
+DIBUJOS 0.9.0
+Mismo código de segmentación, centro de línea, navegación, orientación,
+mapas y revisión de la versión Windows 0.9.0 aprobada visualmente.
+La proyección de los rayos de la cámara determina las dimensiones y los
+contornos anidados en el mismo fotograma; E amarilla indica la región
+alcanzada por la punta visible, no una diana demostrada. Ramas blancas
+sin rótulos laterales. Guía verde y punta roja sincronizadas.
+Sin evidencia no se inventa E ni se prolonga el eje. Si se mira el eje
+de frente, la línea puede reducirse a un punto. Genere un nuevo análisis;
+los HTML anteriores no se actualizan solos.
+
+VERIFICACIÓN Y LÍMITES
+Pruebas sintéticas de navegación y atlas, proyección, jerarquía, punta
+roja y controles del visor; comprobación de empaquetado y sintaxis.
+No se ha instalado en una sesión real de Slicer de Ubuntu ni ejecutado
+la inferencia neuronal con datos de pacientes en esta compilación.
+No es validación clínica. No usar para guiar procedimientos.

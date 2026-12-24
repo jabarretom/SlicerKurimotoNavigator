@@ -1,0 +1,184 @@
+KURIMOTO NAVIGATOR 0.9.0 — WINDOWS x64
+Prototipo privado de investigación. Slicer 5.12.4, revisión 34645.
+
+INSTALACIÓN
+1. Guardar escenas y casos. No borrar casos_locales ni la carpeta .totalsegmentator.
+2. Abrir Slicer normalmente (NO como administrador).
+3. En Extensions Manager, instalar la extensión desde este ZIP. Si no permite
+   actualizar, retirar solamente Kurimoto Navigator anterior, reiniciar Slicer,
+   instalar este ZIP y reiniciar. No instalar dos copias simultáneamente.
+4. Abrir Kurimoto Navigator. Debe indicar versión 0.9.0. Esperar la verificación
+   automática. Si el motor no está disponible, pulsar Configurar motor IA y
+   confirmar. Se requiere Internet para dependencias/modelo no disponibles.
+5. Esperar “Motor IA comprobado: listo para análisis local”. Si falla, pulsar
+   Ver registro del motor IA y enviar el registro (no contiene la TC).
+6. Preparar un caso de prueba anonimizado. Analizar, mostrar máscara/eje,
+   abrir navegación y atlas. Si el navegador no abre automáticamente, pulsar
+   “Abrir carpeta de resultados / copiar ruta” y abrir navegacion.html
+   desde Edge, Chrome o Firefox. No separar HTML de sus recursos adyacentes.
+
+CAMBIOS 0.9.0
+- El dibujo nace de las profundidades de los mismos rayos del fotograma virtual;
+  sin zoom propio ni elipses recolocadas. Contornos anidados de regiones
+  visibles con separación persistente. No equivale a una carina validada.
+- La punta roja y línea verde usan la misma proyección en vista y dibujo.
+  E amarillo marca la región dibujada que contiene la punta y cuya
+  profundidad alcanza el extremo visible del eje.
+  Sin punta o sin región comprobable no se fuerza E; no se prolonga el eje.
+- Atlas de estaciones: mismo dibujo de la cámara asociada, no un dibujo de
+  la estación siguiente. Los mapas tomográficos originales siguen disponibles.
+- Los tamaños son aparentes en la proyección, no calibres anatómicos.
+- No modifica segmentación, eje, cámaras ni cortes originales.
+- Genere un nuevo análisis.
+
+CAMBIOS 0.8.9
+- Esquema por fotograma ampliado para ocupar mejor el círculo exterior;
+  zoom común de hasta 1.8x, limitado por la extensión de las luces y sus
+  contornos. Mantiene los tamaños relativos, ángulos, jerarquía y posiciones
+  relativas a la cámara; no aumenta una luz por separado.
+- Solo E se rotula; las otras luces quedan blancas sin L1, L2, etc.
+  También se eliminan L1/L2 del dibujo jerárquico de estaciones.
+- No se modifica la geometría de estaciones, la segmentación, la cámara
+  ni el eje candidato. Los tamaños son proyecciones, no calibres medidos.
+- Genere un nuevo análisis para ver los cambios.
+
+CAMBIOS 0.8.8
+- Dibujos de cada fotograma anclados al centro de la cámara: centros y
+  angulaciones de las luces en su proyección original, sin redistribución
+  de centroides. Escala común; óvalos aproximados.
+- Contorno de una luz proximal común cuando un subconjunto de luces
+  distales pertenece a esa misma región visible en dos planos consecutivos.
+  Se conservan las agrupaciones anidadas compatibles. Si faltan evidencias
+  o el contorno se superpone a otra región, no se inventa una agrupación.
+- E amarillo, L blancas. No se cambian la ruta, la cámara ni la elección
+  de plano de 0.8.7. No asigna nombres ni anatomía clínica validada.
+- Genere un nuevo análisis.
+
+CAMBIOS 0.8.7
+- Toda región con etiqueta E se rellena de amarillo, incluida una luz única
+  o una separación aún no confirmada. Las regiones L quedan blancas.
+- El amarillo representa la intersección visible del eje candidato, no
+  la validación anatómica de la bifurcación ni del recorrido.
+- Mantiene la prioridad de divisiones separadas de 0.8.6 y sus avisos de
+  incertidumbre. No se inventan nombres bronquiales de Kurimoto.
+- Genere un nuevo análisis para actualizar los dibujos.
+
+CAMBIOS 0.8.6 (histórico; la regla de relleno se modifica en 0.8.7)
+- Explora hasta 54 mm por los rayos ya trazados de cada cámara, para
+  distinguir divisiones centrales grandes. Prioriza luces separadas en
+  planos adyacentes antes que una región única que intersecta el eje.
+- Amarillo solo en la luz E si hay separación persistente. Una región
+  confluente o una separación no persistente se muestra sin relleno.
+- No se fuerza una carina o división si la geometría no la demuestra.
+- Carátula original en estilo esquemático del módulo y recurso del icono
+  para Extension Manager local (puede requerir reiniciar tras cargar).
+- Navegación endoluminal con fines académicos. No validado para uso clínico.
+  Desarrollado por Jaime Barreto, neumólogo intervencionista,
+  Hospital Universitario de Santander.
+- Segmentación y cálculo de ruta intactos. Genere un nuevo análisis.
+
+CAMBIOS 0.8.5
+- Dibujo de estilo manual para cada fotograma: círculo exterior conceptual,
+  óvalos de trazo negro, fondo blanco, E amarillo pálido, L1/L2 sin relleno.
+- Mantiene la misma selección de plano y las regiones visibles de 0.8.4.
+  Se idealizan forma, tamaño y posición relativa sin escala anatómica.
+  L es una región visible, no una identidad anatómica entre fotogramas.
+- Conserva la orientación A/P de la cámara. Si no hay evidencia suficiente
+  no inventa luces. Los esquemas de estaciones existentes no cambian.
+- Genere un nuevo análisis para obtener los nuevos dibujos.
+
+CAMBIOS 0.8.4
+- Esquema independiente para cada vista endoluminal, sincronizado con
+  el deslizador, reproducción y botones. Permanece visible entre estaciones.
+- Cada esquema muestra regiones de luz predicha visibles en un plano
+  delante de su propia cámara, con igual perspectiva y orientación A/P.
+  Ámbar: intersección visible del eje candidato, si existe. Gris claro:
+  otras regiones visibles. No equivale a una división anatómica.
+- Los mapas detallados de estaciones se conservan debajo. Sin cambios
+  en la segmentación, el eje, la orientación ni el indicador verde/rojo.
+- Genere un análisis nuevo: los HTML anteriores no se actualizan solos.
+
+CAMBIOS 0.8.3
+- Indicador endoluminal más simple: una línea verde corta y fina, punta roja
+  en el último punto visible del eje. Se acorta si la proyección se pliega.
+  Una proyección alineada puede mostrar solo el punto rojo.
+- La punta roja en la cámara no representa la diana; el punto rojo del
+  esquema coronal sigue indicando la diana independiente.
+- Conserva literalmente el eje 3D y las comprobaciones de visibilidad. No
+  modifica el recorrido, la máscara, la orientación ni los mapas.
+- Genere un análisis nuevo para actualizar las imágenes.
+
+CAMBIOS 0.8.2
+- Reúne la instalación privada del 20/12 y el inicio traqueal manual del 21/12.
+- Si el inicio automático falla, marque una semilla en luz traqueal en la TC
+  y pulse 3 nuevamente. Se verifica el punto en el volumen y en la máscara.
+- Vista endoluminal con línea verde conmutable: proyección del tramo del eje
+  calculado visible desde la cámara virtual, con comprobación de oclusión
+  contra la luz predicha. Un eje recto puede proyectarse como un punto.
+- Esquema coronal de progreso acumulado verde; eje pendiente en gris y diana
+  roja independiente. No prolonga el eje hasta una lesión sin continuidad.
+- Sin cambios de modelo, extracción de eje, orientación RAS ni mapas.
+- Se conserva deliberadamente la carpeta motor-0.8.1 para reutilizar sus
+  dependencias y pesos. No hace falta reinstalar si la comprobación tiene éxito.
+- Para ver la línea verde, genere un análisis nuevo; los HTML ya guardados
+  conservan su versión anterior.
+
+CAMBIOS DE LA BASE 0.8.1
+- Paquetes nuevos o incompatibles instalados en una capa privada:
+  %LOCALAPPDATA%\KurimotoNavigator\motor-0.8.1\python312\site-packages
+  (el nombre python312 depende de la versión del intérprete).
+  Se reutilizan dependencias compatibles ya instaladas; pip resuelve sin
+  modificar y luego instala solo los candidatos en la capa privada.
+- Si falta una pareja utilizable de torch/torchvision, se intenta instalar
+  una pareja CPU desde el índice oficial de PyTorch en la capa privada.
+- Modelo Dataset117 y configuración en carpeta privada; se reutiliza por
+  copia sin ACL un modelo antiguo accesible y con el SHA-256 esperado,
+  o se descarga nuevamente de la fuente oficial si no puede reutilizarse.
+  No se altera ni elimina el modelo antiguo.
+- Registro de instalación: %LOCALAPPDATA%\KurimotoNavigator\instalacion_motor.log
+- Registro de verificación: %LOCALAPPDATA%\KurimotoNavigator\verificacion_motor.log
+- Comprobación de importaciones, versiones de TotalSegmentator/nnU-Net,
+  lectura de metadatos del modelo y SHA-256 del checkpoint.
+- Bloqueo del análisis hasta la comprobación satisfactoria.
+- Navegador predeterminado, ruta en portapapeles y apertura manual desde carpeta.
+- En la base 0.8.1 no se cambiaron los módulos de análisis o visualización.
+
+VERIFICACIÓN Y LÍMITES
+La base 0.8.1 documenta seis pruebas locales simuladas del instalador (ruta privada, plan pip sin
+modificar Slicer, rechazo de descargas sin hash, copiar modelo verificado,
+rechazar checkpoint incorrecto, conservar modelo privado válido).
+0.8.2: sintaxis de todo el código comprobada; modelo/segmentación/eje/revisión
+sin cambios byte a byte respecto a la base. Prueba de proyección, ocultación
+tras pared, fin de eje, generación de visor y mapas sobre un tubo sintético
+ramificado, controles JS simulados y flujo de semilla manual con IA simulada.
+0.8.4: generación de un esquema por fotograma en un tubo sintético ramificado;
+comprobaciones de correspondencia de índice y controles JS simulados.
+0.8.5: mismas regiones/plano/recorrido que 0.8.4 en prueba sintética;
+verificada orientación relativa, ausencia de amarillo sin intersección,
+caso sin región visible y sincronización de controles JS simulados.
+0.8.6: prueba sintética de división a más de 22 mm; dos luces persistentes,
+sin intersección candidata, separación aislada y luz confluente sin amarillo.
+Prueba simulada de escritura de icono limitado a la extensión instalada.
+En el caso sintético previo, cámaras, ruta y mapas de estaciones sin cambios.
+El aspecto inicial de Extension Manager depende de su caché local; puede
+mostrar un icono genérico hasta cargar el módulo y reabrir el gestor.
+0.8.7: pruebas sintéticas de una luz, división persistente, separación
+no persistente y ausencia de intersección; plano, cámara, ruta y mapas
+de estación idénticos a 0.8.6. Controles JS simulados.
+0.8.8: prueba sintética de tres luces con dos hijas de un contorno común;
+se comprueba persistencia en dos planos, rechazo de agrupaciones no
+respaldadas, centros proyectados y orientación de los óvalos. Visor y
+controles JS simulados. No se dispone del volumen de la captura del usuario.
+0.8.9: prueba sintética de dibujo ampliado, rótulo E exclusivo y ausencia
+de E sin intersección; jerarquía conservada y controles JS simulados.
+0.9.0: árbol sintético de tres luces y dos niveles; proporciones proyectadas,
+coincidencia de punta roja, ausencia de E sin evidencia o antes de alcanzar
+la profundidad, generación real de visor sintético y controles JS simulados.
+Los contornos de profundidad son una aproximación visual, no una lectura
+validada de carinas. Una línea puede reducirse a punto si se ve de frente.
+No son pruebas clínicas ni verificación en Windows real.
+Aún no se ha ejecutado este paquete desde Slicer en Windows real, ni se han
+verificado descargas, dependencias binarias o inferencia real.
+No usar para guiar biopsias o procedimientos; se necesita validación
+anatómica independiente, técnica y clínica previa. No subir imágenes ni datos
+identificables en registros compartidos.
