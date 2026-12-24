@@ -1,4 +1,4 @@
-# Kurimoto Navigator 0.9.0
+# Kurimoto Navigator 0.9.0 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25613292.svg)](https://doi.org/10.5281/zenodo.25613292)
 
 **Extensión de 3D Slicer para investigación académica en navegación endoluminal virtual y trazado bronquial tomográfico. No validada para uso clínico. No utilizar para guiar biopsias, broncoscopias ni tratamientos.**
 
