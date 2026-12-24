@@ -1,15 +1,23 @@
 cff-version: 1.2.0
-message: "Si utiliza este software de investigación, cítelo indicando la versión."
-title: "Kurimoto Navigator"
+message: "Si utiliza este software en investigaciones o publicaciones científicas, cite esta versión."
+title: "Kurimoto Navigator: software de navegación bronquial endoluminal virtual y trazado bronquial tomográfico"
 type: software
 authors:
   - family-names: "Barreto Menéndez"
     given-names: "Jaime Alberto"
     affiliation: "Hospital Universitario de Santander, Bucaramanga, Colombia"
+    orcid: "https://orcid.org/0009-0003-4945-5858"
 version: "0.9.0"
-date-released: "2026-12-21"
+date-released: "2026-12-24"
+doi: "10.5281/zenodo.25613292"
+repository-code: "https://github.com/jabarretom/SlicerKurimotoNavigator"
+url: "https://doi.org/10.5281/zenodo.25613292"
 keywords:
   - broncoscopia virtual
-  - trazado bronquial
+  - neumología intervencionista
+  - navegación bronquial
+  - método de Kurimoto
+  - segmentación bronquial
+  - inteligencia artificial
   - tomografía computarizada
   - 3D Slicer
