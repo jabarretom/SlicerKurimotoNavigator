@@ -69,3 +69,18 @@ Comunica problemas reproducibles, versión del sistema operativo y de Slicer, y 
 ## Cómo citar este software
 
 Barreto Menéndez, J. A. (2026). *Kurimoto Navigator: software de navegación bronquial endoluminal virtual y trazado bronquial tomográfico* (versión 0.9.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25613292
+
+## Contribuciones
+Al enviar una contribución, usted declara que tiene derecho a hacerlo y autoriza a Jaime Alberto Barreto Menéndez, de forma gratuita, mundial e irrevocable, a usarla, modificarla, distribuirla y licenciarla, incluso comercialmente, como parte de Kurimoto Navigator. Usted conserva la autoría de su aporte.
+
+## Contacto
+
+Para consultas, sugerencias, colaboraciones o solicitudes de autorización
+para uso comercial, puede comunicarse con el autor:
+
+**Jaime Alberto Barreto Menéndez**
+
+- WhatsApp: [+57 316 362 5862](https://wa.me/573163625862)
+- Correo: [jaime.alberto.barreto.menendez@gmail.com](mailto:jaime.alberto.barreto.menendez@gmail.com)
+
+Por favor, escriba en español. No envíe imágenes ni datos que permitan identificar pacientes.
